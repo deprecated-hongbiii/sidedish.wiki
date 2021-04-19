@@ -1,1 +1,0 @@
-[젠델텀회의록](https://hackmd.io/TgUDex7mQLqoTPPWLIEHow?both)
