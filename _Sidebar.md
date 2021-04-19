@@ -8,6 +8,6 @@
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
 # PR 메세지
-* [제니]
-* [아델라]
-* [어텀]
+* [제니][제니]
+* [아델라][아델라]
+* [어텀][어텀]
