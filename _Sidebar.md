@@ -3,6 +3,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[0419]: https://hackmd.io/TgUDex7mQLqoTPPWLIEHow?view#0419-%ED%9A%8C%EC%9D%98%EB%A1%9D
+[0419]: https://github.com/dyongdi/sidedish/wiki/0419-%ED%9A%8C%EC%9D%98
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
