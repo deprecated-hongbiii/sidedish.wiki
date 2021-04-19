@@ -1,4 +1,4 @@
-# My menu
+# 회의록
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
