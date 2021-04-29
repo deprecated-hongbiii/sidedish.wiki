@@ -6,6 +6,7 @@
 * [0423](https://github.com/dyongdi/sidedish/wiki/0423-%ED%9A%8C%EC%9D%98)
 * [0426](https://github.com/dyongdi/sidedish/wiki/0426-%ED%9A%8C%EC%9D%98)
 * [0427](https://github.com/dyongdi/sidedish/wiki/0427-%ED%9A%8C%EC%9D%98)
+* [0428](https://github.com/dyongdi/sidedish/wiki/0428-%ED%9A%8C%EC%9D%98)
 * [0429](https://github.com/dyongdi/sidedish/wiki/0429-%ED%9A%8C%EC%9D%98)
 
 # PR 메세지
