@@ -17,4 +17,4 @@
 * [0429](https://github.com/dyongdi/sidedish/wiki/0429-PR-Message)
 
 # 활동 기록
-* [바로가기]
+* [바로가기](https://github.com/dyongdi/sidedish/wiki/%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
